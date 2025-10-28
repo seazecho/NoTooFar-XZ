@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#1E3A8A</color>
+    <color name="primary_dark">#1E40AF</color>
+    <color name="primary_light">#3B82F6</color>
+
+    <!-- Accent Colors -->
+    <color name="accent">#06B6D4</color>
+    <color name="accent_light">#22D3EE</color>
+
+    <!-- Background Colors -->
+    <color name="background">#F0F9FF</color>
+    <color name="surface">#FFFFFF</color>
+
+    <!-- Message Colors -->
+    <color name="message_sent">#0EA5E9</color>
+    <color name="message_received">#FFFFFF</color>
+    <color name="message_sent_text">#FFFFFF</color>
+    <color name="message_received_text">#0F172A</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_hint">#94A3B8</color>
+
+    <!-- Input Colors -->
+    <color name="input_background">#F1F5F9</color>
+
+    <!-- Other -->
+    <color name="divider">#E2E8F0</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="status_online">#10B981</color>
+</resources>
